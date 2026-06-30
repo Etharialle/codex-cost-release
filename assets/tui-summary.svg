@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="680" viewBox="0 0 1120 680" role="img" aria-label="Codex Cost TUI summary screen">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111827"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#000" flood-opacity=".35"/>
+    </filter>
+    <style>
+      .term { font: 20px ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; fill: #dbeafe; }
+      .muted { fill: #94a3b8; }
+      .accent { fill: #f87171; font-weight: 700; }
+      .green { fill: #86efac; }
+      .yellow { fill: #fde68a; }
+      .cyan { fill: #67e8f9; }
+      .line { stroke: #38bdf8; stroke-width: 2; }
+      .box { fill: #020617; stroke: #38bdf8; stroke-width: 2; }
+      .sel { fill: #22c55e; }
+    </style>
+  </defs>
+  <rect width="1120" height="680" fill="url(#bg)"/>
+  <rect x="42" y="42" width="1036" height="596" rx="18" fill="#020617" filter="url(#shadow)"/>
+  <circle cx="78" cy="74" r="8" fill="#ef4444"/>
+  <circle cx="104" cy="74" r="8" fill="#f59e0b"/>
+  <circle cx="130" cy="74" r="8" fill="#22c55e"/>
+  <text x="64" y="120" class="term accent">Codex Cost &gt; Summary</text>
+  <text x="300" y="120" class="term muted">| Range: 2026-06-06 to 2026-06-29 | Theme: Bad Wolf</text>
+  <rect x="64" y="144" width="992" height="58" class="box"/>
+  <text x="84" y="180" class="term">Views</text>
+  <text x="166" y="180" class="term accent">Summary</text>
+  <text x="284" y="180" class="term muted">| Time | Projects | Sessions | Models | Filter</text>
+  <rect x="64" y="226" width="992" height="132" class="box"/>
+  <text x="84" y="262" class="term cyan">Summary</text>
+  <text x="84" y="298" class="term">Input tokens   <tspan class="green">137,642,352</tspan>   Output tokens   <tspan class="green">3,416,732</tspan>   Total tokens   <tspan class="green">144,714,358</tspan></text>
+  <text x="84" y="334" class="term">Est. cost      <tspan class="yellow">$18.42</tspan>        Sessions        <tspan class="green">75</tspan>          Projects       <tspan class="green">8</tspan></text>
+  <rect x="64" y="382" width="992" height="94" class="box"/>
+  <text x="84" y="418" class="term cyan">Trend</text>
+  <text x="84" y="452" class="term">Tokens / day  Unit TOK  <tspan class="accent">▁▂▄▃▆█▅▇▁▃▄▆</tspan></text>
+  <text x="84" y="486" class="term muted">Peak 2026-06-18 24,103,880 TOK | Last 2026-06-29 2,214,660 TOK | Avg 5,358,704 TOK</text>
+  <rect x="64" y="502" width="992" height="86" class="box"/>
+  <text x="84" y="538" class="term cyan">Daily Usage</text>
+  <rect x="82" y="552" width="950" height="28" class="sel" opacity=".92"/>
+  <text x="94" y="573" class="term" fill="#020617">2026-06-29   2,214,660 TOK   input 2,050,211   output 164,449   cost $0.42</text>
+  <text x="64" y="620" class="term muted">[tab/right] Next  [d/w/m/y] Period  [[/]] Step  [z/x] Metric  [c] Theme  [q] Quit</text>
+</svg>

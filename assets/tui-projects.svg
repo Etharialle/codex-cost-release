@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="680" viewBox="0 0 1120 680" role="img" aria-label="Codex Cost TUI projects screen with themes and metrics">
+  <defs>
+    <linearGradient id="rainbow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f87171"/>
+      <stop offset=".25" stop-color="#facc15"/>
+      <stop offset=".5" stop-color="#4ade80"/>
+      <stop offset=".75" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#c084fc"/>
+    </linearGradient>
+    <style>
+      .term { font: 20px ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; fill: #f8fafc; }
+      .muted { fill: #cbd5e1; }
+      .accent { fill: #f0abfc; font-weight: 700; }
+      .box { fill: #111827; stroke: #f0abfc; stroke-width: 2; }
+      .sel { fill: url(#rainbow); }
+    </style>
+  </defs>
+  <rect width="1120" height="680" fill="#0f172a"/>
+  <rect x="42" y="42" width="1036" height="596" rx="18" fill="#111827"/>
+  <rect x="42" y="42" width="1036" height="10" fill="url(#rainbow)"/>
+  <text x="64" y="104" class="term accent">Codex Cost &gt; Projects</text>
+  <text x="342" y="104" class="term muted">| Theme: Rainbow | Metric: Sessions</text>
+  <rect x="64" y="132" width="992" height="58" class="box"/>
+  <text x="84" y="168" class="term">Views  Summary | Time | <tspan class="accent">Projects</tspan> | Sessions | Models | Filter</text>
+  <rect x="64" y="218" width="992" height="326" class="box"/>
+  <text x="84" y="254" class="term accent">Projects</text>
+  <text x="84" y="292" class="term muted">Label                                      Focus (SES)   Input         Output       Total        Cost</text>
+  <rect x="82" y="310" width="950" height="34" class="sel" opacity=".9"/>
+  <text x="94" y="334" class="term" fill="#020617">C:\data\programming\codex\gabbys_schoolhouse     31       84,036,549   1,985,330    86,021,879   $9.61</text>
+  <text x="94" y="374" class="term">C:\data\programming\codex\supperstack            18       26,858,183     542,001    27,400,184   $3.08</text>
+  <text x="94" y="414" class="term">C:\data\programming\codex\myst-clone             11       11,923,627     201,447    12,125,074   $1.44</text>
+  <text x="94" y="454" class="term">C:\data\programming\codex\chief-of-staff          9       11,607,528     320,884    11,928,412   $1.18</text>
+  <text x="94" y="494" class="term">C:\data\programming\codex\serenity-labs           6        9,619,851     216,932     9,836,783   $0.94</text>
+  <rect x="64" y="568" width="992" height="36" class="box"/>
+  <text x="84" y="592" class="term muted">Cycle themes with c or t. Focus the comparison column with z/x.</text>
+  <text x="64" y="630" class="term muted">Single binary. Local logs. Fast enough to run whenever curiosity gets nosy.</text>
+</svg>
